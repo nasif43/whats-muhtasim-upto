@@ -225,7 +225,7 @@
     "cat": "web",
     "tag": "Next.js · Prisma",
     "tagClass": "ts",
-    "stage": "shipped",
+    "stage": "scoping",
     "date": "Aug 12",
     "note": "Internal Next.js + Prisma timecard and attendance tracking web app."
   }
