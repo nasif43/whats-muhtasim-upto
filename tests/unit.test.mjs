@@ -84,8 +84,8 @@ function jsonResponse(body, { ok = true, status = 200 } = {}) {
 
 describe('1. js/data.js & kanban.json parity', () => {
   it('DEFAULT_KB_ITEMS matches kanban.json deeply and preserves 8-key schema', () => {
-    assert.equal(DEFAULT_KB_ITEMS.length, 19);
-    assert.equal(kanbanJson.length, 19);
+    assert.equal(DEFAULT_KB_ITEMS.length, 23);
+    assert.equal(kanbanJson.length, 23);
     assert.deepEqual(DEFAULT_KB_ITEMS, kanbanJson);
 
     const expectedKeys = ['id', 'title', 'cat', 'tag', 'tagClass', 'stage', 'date', 'note'];
@@ -117,8 +117,8 @@ describe('1. js/data.js & kanban.json parity', () => {
 });
 
 describe('2. WORK_TARGET_MAP & resolveWorkTarget', () => {
-  it('maps all 19/19 kanban items with valid cardId and boolean isOlder', () => {
-    assert.equal(Object.keys(WORK_TARGET_MAP).length, 19);
+  it('maps all 23/23 kanban items with valid cardId and boolean isOlder', () => {
+    assert.equal(Object.keys(WORK_TARGET_MAP).length, 23);
     for (const item of kanbanJson) {
       const target = resolveWorkTarget(item.id);
       assert.ok(target, `Missing target mapping for ${item.id}`);
@@ -155,7 +155,7 @@ describe('2. WORK_TARGET_MAP & resolveWorkTarget', () => {
     });
   });
 
-  it('all 17 referenced cardIds exist in index.html with matching #older-projects placement', () => {
+  it('all 21 referenced cardIds exist in index.html with matching #older-projects placement', () => {
     const olderMarker = '<div id="older-projects"';
     const olderStart = indexHtml.indexOf(olderMarker);
     assert.ok(olderStart > 0, '#older-projects container missing from index.html');
@@ -172,7 +172,7 @@ describe('2. WORK_TARGET_MAP & resolveWorkTarget', () => {
         `isOlder mismatch for ${kbId} -> ${target.cardId}`
       );
     }
-    assert.equal(seenCards.size, 17);
+    assert.equal(seenCards.size, 21);
   });
 
   it('handles unknown/unsafe keys cleanly and returns non-mutating shallow copies', () => {

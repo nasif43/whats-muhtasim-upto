@@ -783,7 +783,7 @@
     <p class="sub">Muhtasim Hossain · AI/ML Engineer at Metamorphosis Ltd</p>
     <div class="header-meta">
       <span class="pill pill-green">Active — June 2026 to now</span>
-      <span class="pill pill-muted">19 items · June → November 2026</span>
+      <span class="pill pill-muted">23 items · June → December 2026</span>
     </div>
   </div>
 </header>
@@ -866,7 +866,40 @@
 <div id="tab-work" class="tab-content">
 
   <!-- ══ NOVEMBER 2026 ══ -->
-  <div class="section-label">Active &amp; Recent — October – November 2026</div>
+  <div class="section-label">Active &amp; Recent — October – December 2026</div>
+
+  <!-- UK Warehouses Lead Scraper -->
+  <div class="pcard" id="card-ukwarehouses">
+    <div class="pcard-top">
+      <div class="pcard-main">
+        <div class="pcard-title">
+          UK Warehouses Lead Scraper
+          <span class="badge b-done"><span class="badge-dot"></span> Done</span>
+        </div>
+        <div class="pcard-subtitle">Automated Google Maps scraping, merging, and enrichment pipeline for UK / Birmingham warehouse leads, producing a master CSV and structured JSONL audit logs.</div>
+        <div class="pcard-tags">
+          <span class="tag py">Python</span>
+          <span class="tag">Google Maps Scraper</span>
+          <span class="tag">Bash Pipeline</span>
+          <span style="font-size:11px;color:var(--muted);align-self:center;">Dec 2–4 · Local</span>
+        </div>
+      </div>
+      <button class="pcard-toggle" onclick="toggleCard('card-ukwarehouses')">
+        Details <svg class="icon icon-sm chevron"><use href="#i-chevron-down"/></svg>
+      </button>
+    </div>
+    <div class="pcard-wins">
+      <span class="win-chip">Automated merge + enrichment pipeline</span>
+      <span class="win-chip">Birmingham warehouses master CSV</span>
+      <span class="win-chip">JSONL &amp; run-level pipeline logs</span>
+    </div>
+    <div class="pcard-body">
+      <div class="body-section">
+        <div class="body-label">What was done</div>
+        <div class="hbox">Built an automated lead-generation pipeline (<code>run_pipeline.sh</code>) combining <code>google-maps-scraper</code> with custom Python merge (<code>merge_scrapes.py</code>) and enrichment (<code>enrich_warehouses.py</code>) scripts to compile <code>birmingham_warehouses.csv</code> with reproducible run logs.</div>
+      </div>
+    </div>
+  </div>
 
   <!-- MetaPOS -->
   <div class="pcard" id="card-metapos">
@@ -1278,6 +1311,39 @@
     </div>
   </div>
 
+  <!-- Murtad BN Book Extractor & Reader -->
+  <div class="pcard" id="card-murtad">
+    <div class="pcard-top">
+      <div class="pcard-main">
+        <div class="pcard-title">
+          Murtad BN Book Extractor &amp; Reader
+          <span class="badge b-done"><span class="badge-dot"></span> Done</span>
+        </div>
+        <div class="pcard-subtitle">Custom Bijoy-to-Unicode PDF CMap extraction pipeline and web reader converting legacy Bengali PDF streams into structured <code>book_data.json</code>.</div>
+        <div class="pcard-tags">
+          <span class="tag py">Python</span>
+          <span class="tag ts">Web App</span>
+          <span class="tag">Bengali Unicode / CMap</span>
+          <span style="font-size:11px;color:var(--muted);align-self:center;">Oct 21 · GitHub (metakave)</span>
+        </div>
+      </div>
+      <button class="pcard-toggle" onclick="toggleCard('card-murtad')">
+        Details <svg class="icon icon-sm chevron"><use href="#i-chevron-down"/></svg>
+      </button>
+    </div>
+    <div class="pcard-wins">
+      <span class="win-chip">Bijoy PDF stream &amp; CMap parser</span>
+      <span class="win-chip">Automated character mapping rules</span>
+      <span class="win-chip">Web reader built on book_data.json</span>
+    </div>
+    <div class="pcard-body">
+      <div class="body-section">
+        <div class="body-label">What was done</div>
+        <div class="hbox">Reverse-engineered legacy Bijoy-encoded Bengali PDF character maps (<code>derive_char_table.py</code>, <code>parse_cmap_full.py</code>, <code>build_perfect_extractor.py</code>) into clean Unicode JSON and paired it with a dedicated reader frontend in <code>app/</code>.</div>
+      </div>
+    </div>
+  </div>
+
   <!-- Rico Meta Ads & CRM (CAPI) -->
   <div class="pcard" id="card-capi">
     <div class="pcard-top">
@@ -1353,6 +1419,70 @@
   <div id="older-projects" style="display:none;">
 
   <div class="section-label">Completed — August – Early October 2026</div>
+
+  <!-- FCI Apparel MES (Odoo 19) -->
+  <div class="pcard" id="card-fci-mes">
+    <div class="pcard-top">
+      <div class="pcard-main">
+        <div class="pcard-title">
+          FCI Apparel MES (Odoo 19)
+          <span class="badge b-done"><span class="badge-dot"></span> Done</span>
+        </div>
+        <div class="pcard-subtitle">Ad-hoc Odoo 19 Manufacturing Execution System modules (<code>fci_apparel_mes</code>, <code>_floor</code>, <code>_hr</code>) extending native MRP for garment sewing floor execution.</div>
+        <div class="pcard-tags">
+          <span class="tag oo">Odoo 19</span>
+          <span class="tag py">Python</span>
+          <span class="tag">Apparel MES</span>
+          <span style="font-size:11px;color:var(--muted);align-self:center;">Aug 11–12 · Ad-hoc (Rokon bhai)</span>
+        </div>
+      </div>
+      <button class="pcard-toggle" onclick="toggleCard('card-fci-mes')">
+        Details <svg class="icon icon-sm chevron"><use href="#i-chevron-down"/></svg>
+      </button>
+    </div>
+    <div class="pcard-wins">
+      <span class="win-chip">SMV operation bulletin on mrp.routing.workcenter</span>
+      <span class="win-chip">Line balancing &amp; bottleneck wizard</span>
+      <span class="win-chip">Hourly output board &amp; operation-level DHU QC</span>
+    </div>
+    <div class="pcard-body">
+      <div class="body-section">
+        <div class="body-label">What was done</div>
+        <div class="hbox">Built a 3-module Odoo 19 Community MRP prototype for Rokon bhai (<code>fci_apparel_mes</code>, <code>fci_apparel_mes_floor</code>, <code>fci_apparel_mes_hr</code>) with SMV/machine/skill-grade operation bulletins, pitch-time line balancing, hourly efficiency tracking, operation-attributed DHU quality checks, and demo data seeding.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Metamorphosis Timecard -->
+  <div class="pcard" id="card-timecard">
+    <div class="pcard-top">
+      <div class="pcard-main">
+        <div class="pcard-title">
+          Metamorphosis Timecard
+          <span class="badge b-done"><span class="badge-dot"></span> Done</span>
+        </div>
+        <div class="pcard-subtitle">Internal Metamorphosis timecard &amp; attendance web application built with Next.js, TypeScript, and Prisma.</div>
+        <div class="pcard-tags">
+          <span class="tag ts">Next.js / TS</span>
+          <span class="tag">Prisma</span>
+          <span style="font-size:11px;color:var(--muted);align-self:center;">Aug 12 · GitHub</span>
+        </div>
+      </div>
+      <button class="pcard-toggle" onclick="toggleCard('card-timecard')">
+        Details <svg class="icon icon-sm chevron"><use href="#i-chevron-down"/></svg>
+      </button>
+    </div>
+    <div class="pcard-wins">
+      <span class="win-chip">Next.js + Prisma schema</span>
+      <span class="win-chip">Teammate onboarding docs</span>
+    </div>
+    <div class="pcard-body">
+      <div class="body-section">
+        <div class="body-label">What was done</div>
+        <div class="hbox">Set up and documented the internal <code>mm-timecard</code> Next.js + Prisma application with teammate setup instructions and changelog.</div>
+      </div>
+    </div>
+  </div>
 
   <!-- AI4BT Global Summit -->
   <div class="pcard" id="card-ai4bt">
@@ -1806,6 +1936,10 @@
     { id: 'kb-uni',      title: 'UniWatch — University Deadline Monitor',cat: 'odoo',   tag: 'Odoo 19',          tagClass: 'oo', stage: 'shipped',  date: 'Jul 19',  note: 'Monitor 5+ Australian uni pages for deadline changes; shipped to RICO client.' },
     { id: 'kb-url',      title: 'Odoo Short URL Maker',                  cat: 'odoo',   tag: 'Odoo',             tagClass: 'oo', stage: 'shipped',  date: 'Jul 22',  note: 'URL shortener built & deployed to VPS same day.' },
     { id: 'kb-installer',title: 'Odoo Agentic Installer',                cat: 'odoo',   tag: 'Ansible',          tagClass: 'ans',stage: 'shipped',  date: 'Jul 22',  note: 'Zero-touch Odoo install agent; OpenRouter AI integration.' },
+    { id: 'kb-ukwarehouses', title: 'UK Warehouses Lead Scraper',         cat: 'web',    tag: 'Python · Maps',    tagClass: 'py', stage: 'shipped',  date: 'Dec 4',   note: 'Google Maps scraping & enrichment pipeline for UK/Birmingham warehouse leads.' },
+    { id: 'kb-murtad',   title: 'Murtad BN Book Extractor & Reader',      cat: 'web',    tag: 'Python · Web',     tagClass: 'py', stage: 'shipped',  date: 'Oct 21',  note: 'Bijoy-to-Unicode PDF CMap extractor and structured Bengali reader web app.' },
+    { id: 'kb-fci-mes',  title: 'FCI Apparel MES (Odoo 19)',              cat: 'odoo',   tag: 'Odoo 19',          tagClass: 'oo', stage: 'shipped',  date: 'Aug 12',  note: 'Ad-hoc apparel sewing floor MES modules: SMV bulletin, line balancing, hourly board & DHU QC.' },
+    { id: 'kb-timecard', title: 'Metamorphosis Timecard',                 cat: 'web',    tag: 'Next.js · Prisma', tagClass: 'ts', stage: 'shipped',  date: 'Aug 12',  note: 'Internal Next.js + Prisma timecard and attendance tracking web app.' },
   ];
 
   /* Map kb-id → card-id in Work tab (strip "kb-" → "card-") */

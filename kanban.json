@@ -188,5 +188,45 @@
     "stage": "shipped",
     "date": "Jul 22",
     "note": "Zero-touch Python + Ansible Odoo installer + OpenRouter AI patch."
+  },
+  {
+    "id": "kb-ukwarehouses",
+    "title": "UK Warehouses Lead Scraper",
+    "cat": "web",
+    "tag": "Python · Maps",
+    "tagClass": "py",
+    "stage": "shipped",
+    "date": "Dec 4",
+    "note": "Google Maps scraping & enrichment pipeline for UK/Birmingham warehouse leads."
+  },
+  {
+    "id": "kb-murtad",
+    "title": "Murtad BN Book Extractor & Reader",
+    "cat": "web",
+    "tag": "Python · Web",
+    "tagClass": "py",
+    "stage": "shipped",
+    "date": "Oct 21",
+    "note": "Bijoy-to-Unicode PDF CMap extractor and structured Bengali reader web app."
+  },
+  {
+    "id": "kb-fci-mes",
+    "title": "FCI Apparel MES (Odoo 19)",
+    "cat": "odoo",
+    "tag": "Odoo 19",
+    "tagClass": "oo",
+    "stage": "shipped",
+    "date": "Aug 12",
+    "note": "Ad-hoc apparel sewing floor MES modules: SMV bulletin, line balancing, hourly board & DHU QC."
+  },
+  {
+    "id": "kb-timecard",
+    "title": "Metamorphosis Timecard",
+    "cat": "web",
+    "tag": "Next.js · Prisma",
+    "tagClass": "ts",
+    "stage": "shipped",
+    "date": "Aug 12",
+    "note": "Internal Next.js + Prisma timecard and attendance tracking web app."
   }
 ]
